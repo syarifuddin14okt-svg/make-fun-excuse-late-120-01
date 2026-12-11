@@ -13,10 +13,18 @@ import { join } from "node:path";
 // Critique 3: Drier and more original, yet the meeting image slightly buries
 // the simple, relatable crime: bargaining with the snooze button.
 //
-// Revision 2 (final): Keep the negotiation, make the consequence absurdly
+// Revision 2: Keep the negotiation, make the consequence absurdly
 // contractual, and land the time jump in the last three words.
+// "Sorry — I negotiated five extra minutes with my alarm and woke up having signed a forty-minute contract."
+//
+// Revision 3: That version explains the contract; a subscription auto-renewal
+// is shorter, more current, and lets the alarm do the betraying.
+// Critique: "quietly renewed" is too soft and the line ends without a sting.
+//
+// Revision 4 (final): "auto-renewed" makes it involuntary, and the blunt
+// "No refunds." supplies the trapped-subscriber punchline.
 const line =
-  "Sorry — I negotiated five extra minutes with my alarm and woke up having signed a forty-minute contract.";
+  "Sorry — I asked my alarm for five more minutes; it auto-renewed me for forty. No refunds.";
 
 const charCount = [...line].length;
 if (charCount < 1 || charCount > 120) {
